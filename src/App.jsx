@@ -9,7 +9,7 @@ function App() {
             <Routes>
                 <Route element={<Layout />}>
                     <Route index element={<Home />} />
-                    <Route path="projects/:slug" element={<ProjectDetail />} />
+                    <Route path="projects/:slug/:sub?" element={<ProjectDetail />} />
                 </Route>
             </Routes>
         </Router>

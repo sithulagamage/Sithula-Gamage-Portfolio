@@ -3,9 +3,9 @@ import { TetLinkDiagram, PCBShowcase } from '../../CaseStudy/CaseStudyWidgets';
 import { Lightbox } from '../../Lightbox/Lightbox';
 import { useLightbox } from '../../../hooks/useLightbox';
 import { useLazyImages } from '../../../hooks/useLazyImages';
-import { getProjectBySlug } from '../../../data/projects';
+import { getSubpage } from '../../../data/projects';
 
-const project = getProjectBySlug('transcutaneous-data-transfer');
+const project = getSubpage('ubh', 'tet');
 
 export const TranscutaneousDataTransfer = () => {
     const images = useLazyImages({
@@ -26,17 +26,8 @@ export const TranscutaneousDataTransfer = () => {
 
     const lightbox = useLightbox();
 
-    const introMedia = images.externalTopRender && (
-        <img
-            src={images.externalTopRender}
-            alt="Top-down render of the external data transfer PCB"
-            onClick={() => lightbox.open(images.externalTopRender)}
-            style={{ cursor: 'zoom-in' }}
-        />
-    );
-
     return (
-        <CaseStudyLayout project={project} introMedia={introMedia}>
+        <CaseStudyLayout project={project} backTo="/projects/ubh" backLabel="Back to UBH">
             {/* <CaseStudySection title="The Challenge">
                 <div className="challenge-block">
                     <p className="challenge-question">

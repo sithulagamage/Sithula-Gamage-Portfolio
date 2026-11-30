@@ -24,3 +24,15 @@
     background-position: center;
     background-repeat: no-repeat;
 }
+
+.project-media--coming-soon {
+    background-color: var(--color-surface);
+}
+
+.project-media--project-beacon {
+    background-image: url(../assets/project-beacon/backpack-pal-trio.jpeg);
+    background-color: #0b0e14;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}

@@ -29,7 +29,13 @@ function collectSections(node, acc = []) {
     return acc;
 }
 
-export function CaseStudyLayout({ project, introMedia, children }) {
+export function CaseStudyLayout({
+    project,
+    introMedia,
+    children,
+    backTo = '/#projects',
+    backLabel = 'Back to projects',
+}) {
     const tocLinks = collectSections(children).map((child) => ({
         id: child.props.id || slugify(child.props.title),
         label: child.props.title,
@@ -56,8 +62,8 @@ export function CaseStudyLayout({ project, introMedia, children }) {
         <article className="case-study">
             <section className="hero page-hero case-hero">
                 <div className="hero-inner">
-                    <Link to="/#projects" className="case-study-back">
-                        <ArrowBackIcon fontSize="small" /> Back to projects
+                    <Link to={backTo} className="case-study-back">
+                        <ArrowBackIcon fontSize="small" /> {backLabel}
                     </Link>
 
                     <h1 className="hero-title case-hero-title">{project.title}</h1>
@@ -103,8 +109,8 @@ export function CaseStudyLayout({ project, introMedia, children }) {
             </div>
 
             <footer className="case-study-footer">
-                <Link to="/#projects" className="case-study-back">
-                    <ArrowBackIcon fontSize="small" /> Back to projects
+                <Link to={backTo} className="case-study-back">
+                    <ArrowBackIcon fontSize="small" /> {backLabel}
                 </Link>
                 <p className="case-study-footer-copy">© {new Date().getFullYear()} Sithula Gamage</p>
             </footer>

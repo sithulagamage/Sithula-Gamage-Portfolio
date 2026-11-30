@@ -5,7 +5,9 @@ export const experience = [
         role: 'Mechatronics Engineering Intern',
         organisation: 'Contactile',
         dates: 'Aug. 2026 - Present',
-        tech: [],
+        summary:
+            'Designed and built an inline power measurement system to measure voltage and current for Contactile’s robotic grippers.',
+        tech: ['Power Measurement', 'Voltage & Current Sensing', 'Embedded Systems'],
     },
     {
         role: 'Casual Academic',
@@ -23,7 +25,7 @@ export const experience = [
         organisation: 'UNSW Bionic Hearts',
         dates: 'Mar. 2026 - Present',
         summary:
-            'Designing a Transcutaneous Energy Transfer (TET) system for wireless power and data delivery in a Total Artificial Heart, prototyping and testing TET subsystems to validate wireless power performance under realistic operating conditions.',
+            'Working on the Transcutaneous Energy Transfer (TET) system for wireless power and data delivery in a Total Artificial Heart, prototyping and testing TET subsystems to validate wireless power performance under realistic operating conditions.',
     },
     {
         role: 'Co-Founder',

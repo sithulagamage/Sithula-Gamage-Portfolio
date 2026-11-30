@@ -101,28 +101,6 @@
     border-color: var(--color-accent);
 }
 
-.hero-fact {
-    max-width: 46ch;
-    margin-top: var(--space-2);
-    font-family: var(--font-display);
-    font-style: italic;
-    font-size: 0.95rem;
-    line-height: 1.5;
-    color: var(--color-text-muted);
-}
-
-.hero-fact-label {
-    display: block;
-    font-family: var(--font-heading);
-    font-style: normal;
-    font-weight: 700;
-    font-size: 0.68rem;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    color: var(--color-text-faint);
-    margin-bottom: 4px;
-}
-
 .hero-theme-toggle {
     margin-top: var(--space-6);
     display: inline-flex;

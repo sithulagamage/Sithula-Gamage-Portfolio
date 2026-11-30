@@ -4,6 +4,20 @@ import '../ProjectMedia.css';
 import './ProjectCard.css';
 
 export function ProjectCard({ project, variant = 'secondary' }) {
+    if (project.comingSoon) {
+        return (
+            <div className={`project-card project-card--coming-soon card project-card--${variant}`}>
+                <div className="project-card-media">
+                    <span className="project-card-soon-mark" aria-hidden="true">?</span>
+                </div>
+                <div className="project-card-body">
+                    <h3 className="project-card-title">{project.title}</h3>
+                    <p className="project-card-description">{project.oneLiner}</p>
+                </div>
+            </div>
+        );
+    }
+
     return (
         <Link
             to={`/projects/${project.slug}`}

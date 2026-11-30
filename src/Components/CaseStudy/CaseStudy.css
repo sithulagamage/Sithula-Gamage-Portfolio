@@ -316,3 +316,9 @@
     border: 1px solid var(--color-accent);
     border-radius: var(--radius-pill);
 }
+
+/* Images in a row share one height, cropped to fit */
+.case-study-image-grid--equal .case-study-image {
+    height: clamp(220px, 32vw, 340px);
+    object-fit: cover;
+}
