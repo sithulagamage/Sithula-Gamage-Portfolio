@@ -4,7 +4,6 @@ import EmailOutlinedIcon from '@mui/icons-material/EmailOutlined';
 import GitHubIcon from '@mui/icons-material/GitHub';
 import LinkedInIcon from '@mui/icons-material/LinkedIn';
 import { useTheme } from '../../hooks/useTheme';
-import { useDailyFact } from '../../hooks/useDailyFact';
 import { social } from '../../data/social';
 import './Hero.css';
 
@@ -18,7 +17,6 @@ const NAVBAR_OFFSET = 96;
 
 export const Hero = () => {
     const [theme, toggleTheme] = useTheme();
-    const fact = useDailyFact();
 
     const scrollToSection = (event, id) => {
         event.preventDefault();
@@ -71,13 +69,6 @@ export const Hero = () => {
                         </a>
                     ))}
                 </nav>
-
-                {fact && (
-                    <p className="hero-fact">
-                        <span className="hero-fact-label">Fact of the day</span>
-                        {fact}
-                    </p>
-                )}
 
                 <button
                     type="button"

@@ -142,3 +142,30 @@
     margin-top: auto;
     padding-top: var(--space-2);
 }
+
+/* "Coming soon" placeholder card - not clickable, no hover effects */
+.project-card--coming-soon {
+    cursor: default;
+    border-style: dashed;
+}
+
+.project-card--coming-soon:hover {
+    transform: none;
+}
+
+.project-card--coming-soon::before {
+    display: none;
+}
+
+.project-card--coming-soon .project-card-media {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    filter: none;
+}
+
+.project-card-soon-mark {
+    font-family: var(--font-display);
+    font-size: 3rem;
+    color: var(--color-text-faint);
+}
